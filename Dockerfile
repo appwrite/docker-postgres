@@ -1,7 +1,7 @@
-ARG PG_MAJOR=18
+ARG PG_MAJOR=18@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
 
 # The upstream image ships gosu built with Go 1.24.6; rebuild it with a patched Go.
-FROM --platform=$BUILDPLATFORM golang:1.27.4-trixie AS gosu
+FROM --platform=$BUILDPLATFORM golang:1.27.4-trixie@sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28 AS gosu
 
 ARG GOSU_VERSION=1.20
 ARG TARGETARCH
